@@ -1,0 +1,17 @@
+package com.ex02.dto;
+
+import jakarta.validation.constraints.Min;
+import jakarta.validation.constraints.NotNull;
+import lombok.Getter;
+import lombok.Setter;
+
+@Getter
+@Setter
+public class CreateAccountRequest {
+    @NotNull
+    private Long userId;
+
+    @NotNull
+    @Min(0)
+    private Double balance;
+}
